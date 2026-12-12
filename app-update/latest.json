@@ -1,8 +1,8 @@
 {
-  "versionCode": 126,
-  "versionName": "1.0.126",
+  "versionCode": 127,
+  "versionName": "1.0.127",
   "title": "새 버전이 있습니다",
   "message": "Camera 허용",
-  "apkUrl": "https://logisys-honam.github.io/bank-map/app-update/LOGISYS_Mobile_v1.0.126.apk",
+  "apkUrl": "https://logisys-honam.github.io/bank-map/app-update/LOGISYS_Mobile_v1.0.127.apk",
   "required": false
 }
